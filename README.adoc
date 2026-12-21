@@ -1,8 +1,8 @@
 # pdf-testsuite
 
 The cross-platform, cross-language test suite for PDF codecs: the shared
-corpus and expectations consumed by https://github.com/claricle/pdfrb[pdfrb]
-(Ruby), https://github.com/claricle/pdf-rs[pdf-rs] (Rust), and any other
+corpus and expectations consumed by https://github.com/eikogram/eikogram-pdf-ruby[pdfrb]
+(Ruby), https://github.com/eikogram/eikogram-pdf-rs[pdf-rs] (Rust), and any other
 consumer, in any language, on any platform.
 
 One corpus, one expectations manifest, many implementations. pdfrb is the
